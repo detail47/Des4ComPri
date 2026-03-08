@@ -1,0 +1,9 @@
+function Object = all()
+    Object.ConvCode213 = Code.ConvCode(3, [7 5]);
+    Object.Hamming74 = Code.Hamming();
+    % 不进行编码和解码的原始序列
+    Object.OriginalCode = struct(   ...
+        'encode', @(x) x,           ...
+        'decode', @(x) x            ...
+    );
+end
